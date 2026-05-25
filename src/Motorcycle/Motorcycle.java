@@ -1,11 +1,11 @@
 /**
  * Project: Motorcycle Lab
  * Purpose Details: Demonstrates motorcycle objects using classes.
- * Course: IST
- * Author: Your Name
+ * Course: IST 242
+ * Author: Alexander Hurtak
  * Date Developed: 05/24/2026
  * Last Date Changed: 05/24/2026
- * Revision: 1
+ * Rev:
  */
 
 package Motorcycle;
